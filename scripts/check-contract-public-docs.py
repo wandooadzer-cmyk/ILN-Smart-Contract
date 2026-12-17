@@ -19,6 +19,8 @@ import pathlib
 import re
 import sys
 
+import utils.transport
+import utils.session
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 CRATES = [
     "invoice_liquidity",

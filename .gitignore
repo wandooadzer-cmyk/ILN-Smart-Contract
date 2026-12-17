@@ -6,7 +6,6 @@ target
 .stellar
 
 # Environment files
-.env
 
 node_modules/
 sdk/node_modules/
@@ -29,3 +28,4 @@ notifications/coverage/
 
 fix.md
 status-site/
+config.bat
